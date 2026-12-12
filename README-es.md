@@ -4,7 +4,7 @@
 
 Hola, mi nombre es Franco, tengo 19 años, soy de Argentina y estoy cursando la [Tecnicatura Universitaria en Programación](https://sceu.frba.utn.edu.ar/e-learning/detalle/carrera/3906/tecnicatura-universitaria-en-programacion?id=186145) en la [UTN.BA](https://sceu.frba.utn.edu.ar/e-learning/).
 
-Me gusta la programación, la música clásica y WALL-E, pero también me interesan la robótica y las finanzas.
+Me gustan la programación, la música clásica y WALL-E, pero también me interesan la robótica y las finanzas.
 
 ## Habilidades
 

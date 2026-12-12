@@ -4,7 +4,7 @@
 
 Hi, my name is Franco, I'm 19 years old, I'm from Argentina, and I'm studying the [Associate Degree in Computer Programming](https://sceu.frba.utn.edu.ar/e-learning/detalle/carrera/3906/tecnicatura-universitaria-en-programacion?id=186145) at [UTN.BA](https://sceu.frba.utn.edu.ar/e-learning/).
 
-I enjoy programming, classical music, and WALL-E, but I'm also interested in robotics and finance.
+I like programming, classical music, and WALL-E, and I'm also interested in robotics and finance.
 
 ## Skills
 
